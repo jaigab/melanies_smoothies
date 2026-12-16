@@ -1,7 +1,7 @@
 # Import python packages
 import streamlit as st
-#from snowflake.snowpark.functions import col
-import snowflake.snowpark.functions.col
+from snowflake.snowpark.functions import col
+#import snowflake.snowpark.functions.col
 import requests  
 
 # Write directly to the app
